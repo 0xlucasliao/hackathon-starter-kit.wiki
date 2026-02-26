@@ -23,6 +23,9 @@ This hackathon is designed to give you *real runway*: early collaboration, direc
 - **Discord Community & Support Ticket**  
   https://discord.com/invite/bnbchain
 
+- **Faucet to get testnet BNB (tBNB)**
+  https://hackathon-faucet.vercel.app
+
 ---
 
 ## 📍 Event Details
